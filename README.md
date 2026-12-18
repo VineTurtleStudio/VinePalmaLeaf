@@ -2,23 +2,13 @@
 
 🍇 **葡叶酱 · VineTurtle Studio**
 
-# VinePalmaLeaf（Legacy）
-
-旧版电子书阅读器，已由 VineReader 接替
-
-`阅读与计划` · `旧版` · `Tauri 2 + React`
-
-</div>
-
----
-
-<div align="center">
-
-# VinePalma Leaf 🍃（Legacy）
+# VinePalmaLeaf 🍃（Legacy）
 
 **本地优先的桌面电子书阅读器**
 
 > **状态：Legacy。** 本项目已停止维护，现役阅读器为 [VineReader](https://github.com/VineTurtleStudio/VineReader)。
+
+`阅读与计划` · `旧版` · `Tauri 2 + React`
 
 <a href="#-简体中文">简体中文</a> ·
 <a href="#-繁體中文">繁體中文</a> ·
